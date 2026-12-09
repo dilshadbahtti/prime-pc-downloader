@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prime PC Downloader - Fast downloads for Windows</title>
+<style>
+  :root { --accent: #ff6a13; }
+  body { margin: 0; font: 16px/1.6 "Segoe UI", Arial, sans-serif; color: #1f2328; background: #fff4ec; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 48px 20px; }
+  .card { background: #fff; border: 1px solid #ececec; border-radius: 16px; padding: 36px; }
+  h1 { margin: 0 0 6px; font-size: 34px; }
+  h1 span { color: var(--accent); }
+  .sub { color: #6b7280; margin: 0 0 28px; }
+  .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600;
+         padding: 14px 28px; border-radius: 10px; font-size: 17px; }
+  .btn:hover { background: #e85d0c; }
+  .small { color: #6b7280; font-size: 13px; margin-top: 10px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  footer { text-align: center; color: #6b7280; font-size: 13px; margin-top: 24px; }
+  footer a { color: #6b7280; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>⬇ <span>Prime PC</span> Downloader</h1>
+    <p class="sub">Fast, resumable downloads and video downloads for Windows 10 and 11.</p>
+
+    <a class="btn" id="download" href="#">Download for Windows</a>
+    <p class="small">Free version with ads. Pro version: no ads.</p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Downloads with up to 8 connections at once for more speed</li>
+      <li>Pause and resume, even after restarting the computer</li>
+      <li>Download videos or MP3 from YouTube and other video sites</li>
+      <li>Browser extension for Microsoft Edge, Chrome and Firefox</li>
+      <li>Copy a download link anywhere and the app offers to download it</li>
+      <li>English and Roman Urdu</li>
+    </ul>
+  </div>
+  <footer>
+    <a href="privacy-policy.html">Privacy Policy</a> ·
+    Support: <a href="mailto:uchat.support@gmail.com">uchat.support@gmail.com</a>
+  </footer>
+</div>
+<script>
+  // GitHub Pages address: https://<user>.github.io/<repo>/  ->  latest release download.
+  const user = location.hostname.split(".")[0];
+  const repo = location.pathname.split("/").filter(Boolean)[0] || "prime-pc-downloader";
+  document.getElementById("download").href =
+    `https://github.com/${user}/${repo}/releases/latest/download/PrimePCDownloader-Setup.exe`;
+</script>
+</body>
+</html>
