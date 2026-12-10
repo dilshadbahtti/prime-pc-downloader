@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "notes": "Several videos at once, video tools inside the Setup, 8-part downloads with part bars, saved history, full English / Roman Urdu, Edge store extension support.",
-  "notesUr": "Ek sath kai videos, video tools Setup ke andar, 8 hisson mein download aur har hisse ki bar, history mehfooz, poori English / Roman Urdu, Edge store extension ki support.",
+  "version": "1.2.0",
+  "notes": "Like IDM: press Download on a video in your browser, choose the quality in a small box and it goes straight into your list. Edge offers to turn on the extension by itself. Free and Pro plans.",
+  "notesUr": "IDM jaisa: browser mein video par Download dabayein, chhote box mein quality chunein aur video seedha list mein chali jayegi. Edge extension khud lagane ka poochta hai. Free aur Pro plans.",
   "downloadUrl": "https://github.com/dilshadbahtti/prime-pc-downloader/releases/latest/download/PrimePCDownloader-Setup.exe",
   "mandatory": false
 }
