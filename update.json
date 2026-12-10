@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "notes": "Like IDM: press Download on a video in your browser, choose the quality in a small box and it goes straight into your list. Edge offers to turn on the extension by itself. Free and Pro plans.",
-  "notesUr": "IDM jaisa: browser mein video par Download dabayein, chhote box mein quality chunein aur video seedha list mein chali jayegi. Edge extension khud lagane ka poochta hai. Free aur Pro plans.",
+  "version": "1.3.0",
+  "notes": "Like IDM, for files too: a small box shows the size, lets you rename the file and pick the folder, then Start, Later or Cancel. Download boxes no longer take the keyboard from your browser.",
+  "notesUr": "Files ke liye bhi IDM jaisa box: size dikhata hai, naam aur folder badal sakte hain, phir Start, Baad main ya Cancel. Download box ab browser se keyboard nahi chheenta.",
   "downloadUrl": "https://github.com/dilshadbahtti/prime-pc-downloader/releases/latest/download/PrimePCDownloader-Setup.exe",
   "mandatory": false
 }
