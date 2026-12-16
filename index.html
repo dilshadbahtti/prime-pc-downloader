@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prime PC Downloader - Fast downloads for Windows</title>
+<title>Prime Search Browser - Browser with built-in downloader for Windows</title>
+<link rel="icon" href="icon.svg">
 <style>
   :root { --accent: #ff6a13; }
   body { margin: 0; font: 16px/1.6 "Segoe UI", Arial, sans-serif; color: #1f2328; background: #fff4ec; }
@@ -25,20 +26,21 @@
 <body>
 <div class="wrap">
   <div class="card">
-    <h1>⬇ <span>Prime PC</span> Downloader</h1>
-    <p class="sub">Fast, resumable downloads and video downloads for Windows 10 and 11.</p>
+    <h1><img src="icon.svg" alt="" width="40" height="40" style="vertical-align:-7px"> <span>Prime Search</span> Browser</h1>
+    <p class="sub">A web browser for Windows 10 and 11, with Prime PC Downloader installed along with it.</p>
 
     <a class="btn" id="download" href="#">Download for Windows</a>
     <p class="small">Free version with ads. Pro version: no ads.</p>
 
     <h2>Features</h2>
     <ul>
-      <li>Downloads with up to 8 connections at once for more speed</li>
-      <li>Pause and resume, even after restarting the computer</li>
-      <li>Download videos or MP3 from YouTube and other video sites</li>
+      <li>Tabs, bookmarks, history and saved logins</li>
+      <li>Themes, zoom, private window and reopening closed tabs</li>
+      <li>Download button on videos: the link goes straight to the downloader</li>
+      <li>Downloads with up to 8 connections, with pause and resume</li>
+      <li>Videos or MP3 from YouTube and other video sites</li>
+      <li>Two games to play when the internet is off</li>
       <li>Browser extension for Microsoft Edge, Chrome and Firefox</li>
-      <li>Copy a download link anywhere and the app offers to download it</li>
-      <li>English and Roman Urdu</li>
     </ul>
   </div>
   <footer>
@@ -51,7 +53,7 @@
   const user = location.hostname.split(".")[0];
   const repo = location.pathname.split("/").filter(Boolean)[0] || "prime-pc-downloader";
   document.getElementById("download").href =
-    `https://github.com/${user}/${repo}/releases/latest/download/PrimePCDownloader-Setup.exe`;
+    `https://github.com/${user}/${repo}/releases/latest/download/PrimeSearchBrowser-Setup.exe`;
 </script>
 </body>
 </html>

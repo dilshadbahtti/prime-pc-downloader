@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "notes": "New: Prime Search Browser is included, with the Download button built in. Updates now download automatically. Free version quality is now up to 480p. Pro is now Rs. 300 a month.",
-  "notesUr": "Naya: Prime Search Browser saath shamil, Download button pehle se mojood. Update ab khud download hota hai. Free version mein quality ab 480p tak. Pro ab Rs. 300 mahana.",
+  "version": "1.5.7",
+  "notes": "Now Prime Search Browser, with the downloader included. New icon, a horse in the jumping game, faster mouse control in the spider game.",
+  "notesUr": "Ab Prime Search Browser, downloader saath mein. Naya icon, jump game mein ghora, makri wali game mein mouse tez.",
   "downloadUrl": "https://github.com/dilshadbahtti/prime-pc-downloader/releases/latest/download/PrimePCDownloader-Setup.exe",
-  "sha256": "5a6e47ab7d26a1d6c43b2dbe55d4c188e8479901801d996b80258969083e1629",
+  "sha256": "6e06a25da094b85809cb0f013321972b8ddef6d45500de26ae8990aa3ecb49c3",
   "mandatory": false
 }
