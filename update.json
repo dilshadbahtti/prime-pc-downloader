@@ -1,8 +1,10 @@
 {
-  "version": "1.5.7",
-  "notes": "Now Prime Search Browser, with the downloader included. New icon, a horse in the jumping game, faster mouse control in the spider game.",
-  "notesUr": "Ab Prime Search Browser, downloader saath mein. Naya icon, jump game mein ghora, makri wali game mein mouse tez.",
+  "version": "1.5.8",
+  "notes": "Download Manager now has its own separate Setup, and updates itself with it. Browser users still get the browser with the downloader.",
+  "notesUr": "Download Manager ki ab alag Setup hai aur woh apni hi Setup se update hota hai. Browser lene walon ko browser ke saath downloader milta hai.",
   "downloadUrl": "https://github.com/dilshadbahtti/prime-pc-downloader/releases/latest/download/PrimePCDownloader-Setup.exe",
-  "sha256": "6e06a25da094b85809cb0f013321972b8ddef6d45500de26ae8990aa3ecb49c3",
+  "sha256": "f02f11f92be55d440b63cca28cad969aef5a416c669cbd09c2ed08128c14db26",
+  "downloaderUrl": "https://github.com/dilshadbahtti/prime-pc-downloader/releases/latest/download/DownloadManager-Setup.exe",
+  "downloaderSha256": "a258ae184fe6ef56cad80e460b858b0ddadf0e777bb120079b9c29d04854b8e9",
   "mandatory": false
 }
