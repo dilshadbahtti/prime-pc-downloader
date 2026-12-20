@@ -1,10 +1,10 @@
 {
-  "version": "1.5.8",
+  "version": "1.5.10",
   "notes": "Download Manager now has its own separate Setup, and updates itself with it. Browser users still get the browser with the downloader.",
   "notesUr": "Download Manager ki ab alag Setup hai aur woh apni hi Setup se update hota hai. Browser lene walon ko browser ke saath downloader milta hai.",
   "downloadUrl": "https://github.com/dilshadbahtti/prime-pc-downloader/releases/latest/download/PrimePCDownloader-Setup.exe",
-  "sha256": "f02f11f92be55d440b63cca28cad969aef5a416c669cbd09c2ed08128c14db26",
+  "sha256": "4c6fd11350e2e25c265d3b7d26a311f83e8cb8b84330c909263cf3a25bcabbc0",
   "downloaderUrl": "https://github.com/dilshadbahtti/prime-pc-downloader/releases/latest/download/DownloadManager-Setup.exe",
-  "downloaderSha256": "a258ae184fe6ef56cad80e460b858b0ddadf0e777bb120079b9c29d04854b8e9",
+  "downloaderSha256": "f2f9d0228f615f3a6eec6e21b2752c8b2e05111aa0f7debe6cb0b407edd06e70",
   "mandatory": false
 }
